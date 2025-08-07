@@ -1,0 +1,18 @@
+{
+  "n_layers": 3,
+  "base_layer_size": 490,
+  "layer_1_size": 417,
+  "layer_2_size": 319,
+  "dropout_rate": 0.07800932022121826,
+  "l2_regularization": 4.207053950287936e-06,
+  "activation": "tanh",
+  "batch_normalization": false,
+  "optimizer": "adam",
+  "learning_rate": 3.5498788321965036e-05,
+  "adam_beta1": 0.8578060261623122,
+  "adam_beta2": 0.9519508867315916,
+  "stability_weight": 0.007309539835912915,
+  "batch_size": 32,
+  "early_stopping_patience": 9,
+  "lr_patience": 5
+}
